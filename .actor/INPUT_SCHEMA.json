@@ -1,0 +1,51 @@
+{
+  "title": "AgentIntel input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "description": "markdown = convert each page to clean Markdown; audit = SEO/GEO/AI-crawler readiness audit; both = run both per URL.",
+      "enum": [
+        "markdown",
+        "audit",
+        "both"
+      ],
+      "default": "markdown",
+      "editor": "select"
+    },
+    "startUrls": {
+      "title": "URLs",
+      "type": "array",
+      "description": "Public http/https pages to process. Private and internal addresses are blocked.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://rolenod.com"
+        }
+      ]
+    },
+    "maxChars": {
+      "title": "Max Markdown characters per page",
+      "type": "integer",
+      "description": "Markdown output is truncated to this length (500-200000).",
+      "default": 100000,
+      "minimum": 500,
+      "maximum": 200000,
+      "editor": "number"
+    },
+    "maxItems": {
+      "title": "Max URLs to process",
+      "type": "integer",
+      "description": "Safety cap on URLs processed in one run (1-500).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 500,
+      "editor": "number"
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}

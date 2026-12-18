@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "agentintel-web-markdown-ai-crawler-auditor",
+  "title": "AgentIntel: Website to Markdown & AI Crawler / GEO Auditor",
+  "description": "Convert public web pages to clean Markdown for LLMs/RAG, or audit pages for SEO, GEO and AI-crawler readiness (robots.txt AI bot rules, llms.txt, JSON-LD, scores).",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./INPUT_SCHEMA.json",
+  "output": "./OUTPUT_SCHEMA.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 512,
+  "maxMemoryMbytes": 1024
+}

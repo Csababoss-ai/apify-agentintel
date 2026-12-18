@@ -1,0 +1,28 @@
+{
+  "model": "Pay per event (PPE). Monthly rental pricing was retired by Apify on 2026-10-01, so no monthly plans.",
+  "passPlatformUsageCostsToUser": false,
+  "events": [
+    {
+      "eventName": "apify-actor-start",
+      "title": "Actor start",
+      "priceUsd": 0.005,
+      "note": "Standard start event; covers startup compute."
+    },
+    {
+      "eventName": "markdown-page",
+      "title": "Page converted to Markdown",
+      "priceUsd": 0.004
+    },
+    {
+      "eventName": "audit-page",
+      "title": "Page SEO/GEO/AI-crawler audit",
+      "priceUsd": 0.006
+    }
+  ],
+  "per1000": {
+    "markdownPages": 4,
+    "auditPages": 6
+  },
+  "creatorShare": "80% of event revenue minus platform usage costs of user runs (compute ~ $0.20 per GB-hour on Free/Starter).",
+  "freePlanUsers": "No special restriction proposed; PPE charges apply to all users per Apify rules."
+}
