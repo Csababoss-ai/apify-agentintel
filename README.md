@@ -62,3 +62,14 @@ That is $4 per 1,000 Markdown pages and $6 per 1,000 audits. If your spending li
 - Respect the target site's terms and robots.txt.
 
 Support: arnolddd@mail.grokbot.com
+
+
+## Available Everywhere — Quick Links
+
+- **RapidAPI Hub** (credit card, $0 free tier + $9/$29/$79 plans):
+  - AgentIntel: https://rapidapi.com/rolenod/api/agentintel
+  - DevIntel: https://rapidapi.com/rolenod/api/devintel
+  - DataForge: https://rapidapi.com/rolenod/api/dataforge5
+- **Apify Store:** https://apify.com/rolenod/apify-agentintel
+- **Direct x402 pay-per-call** ($0.01–$0.75 USDC on Base): https://rolenod.com
+- **x402 + MCP Monetization Starter Kit** ($19/$29): https://x402-starter-kit-fawn.vercel.app
